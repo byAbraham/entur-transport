@@ -1,0 +1,39 @@
+{
+  "name": "entur-transport",
+  "version": "1.0.0",
+  "description": "Lightweight TypeScript client for the Entur API — Norwegian public transport (bus, ferry, train, metro). Zero dependencies.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc",
+    "test": "node dist/test.js"
+  },
+  "keywords": [
+    "entur",
+    "norway",
+    "public-transport",
+    "bus",
+    "ferry",
+    "train",
+    "kollektivtransport",
+    "ruter",
+    "fram",
+    "vy",
+    "departure-board",
+    "trip-planner"
+  ],
+  "author": "Abraham Heggvik",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AbrahamCoding/entur-transport"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.3.3",
+    "typescript": "^5.9.3"
+  }
+}
